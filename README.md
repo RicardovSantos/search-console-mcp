@@ -10,6 +10,12 @@ Servidor [MCP](https://modelcontextprotocol.io) que dá ao Claude (ou a qualquer
 
 <p align="center"><img src="docs/images/fluxo-google.svg" alt="Do pedido aos dados do Google" width="90%"></p>
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Cadastrar cada site novo era um ritual manual: verificar o domínio, criar a propriedade, enviar o sitemap e ainda olhar o GA4 em outro lugar. | OAuth com a conta da empresa: um comando verifica o domínio, cria a propriedade e envia o sitemap, e os relatórios do Search Console e do GA4 vêm juntos. |
+
 ## O que faz
 
 - **Lê** cliques, impressões, CTR, posição, buscas e páginas (Search Console); visitas, usuários, origem do tráfego, páginas, eventos e tempo real (GA4); status de indexação por URL.
