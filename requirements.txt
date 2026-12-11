@@ -1,0 +1,6 @@
+mcp==1.30.0
+httpx==0.28.1
+uvicorn[standard]==0.34.0
+starlette>=0.46
+google-auth==2.40.3
+requests==2.33.0

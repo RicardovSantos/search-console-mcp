@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.json.key
+google-sa*.json
